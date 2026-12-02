@@ -127,6 +127,7 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 
 * [SEMRush](https://www.semrush.com/) - All‑in‑one SEO suite for keyword research, competitor analysis, on‑page and backlink audits.
 * [Ahrefs](https://ahrefs.com/) - Comprehensive SEO toolkit with strong focus on backlink intelligence, keyword insights, and site audits.
+* [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) – audits store pages, checks broken links, and prepares product structured data.
 * [Moz](https://moz.com/) - SEO software including keyword explorer, link research, rank tracking, and on‑page optimization.
 * [Google Trends](https://trends.google.com/) - Tool for exploring trending search topics and seasonality for better content planning.
 * [Google Keyword Planner](https://ads.google.com/home/tools/keyword-planner/) - Free keyword research tool provided by Google Ads for finding search volume and competition data.
