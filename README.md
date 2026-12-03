@@ -26,6 +26,7 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 
 * [Klaviyo](https://www.klaviyo.com/) – email & SMS automation tailored for e-commerce.
 * [Omnisend](https://www.omnisend.com/) – omnichannel campaigns: email, SMS, and web push.
+* [Poptin](https://www.poptin.com/) – email campaigns, audience segmentation, and signup popups and forms for online stores.
 * [ActiveCampaign](https://www.activecampaign.com/) – CRM integrated with email workflows.
 * [Brevo (Sendinblue)](https://www.brevo.com/) – EU-friendly email/SMS marketing.
 * [Sender](https://www.sender.net/) – generous free tier for email campaigns.
