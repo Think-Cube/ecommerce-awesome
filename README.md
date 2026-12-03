@@ -262,6 +262,7 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 * [Notion](https://www.notion.so/) - All-in-one productivity tool combining notes, docs, databases, and task boards—great for organizing freelance work.
 * [Clockify](https://clockify.me/) - Free time tracker and timesheet app for tracking work hours across projects and clients.
 * [Harvest](https://www.getharvest.com/) - Time tracking and invoicing tool with team management features, ideal for freelancers and small agencies.
+* [Receipt Edit](https://receiptedit.com/invoice-generator) – free no-signup invoice and receipt generator that downloads a PDF.
 * [Todoist](https://todoist.com/) - Task management app that helps freelancers plan daily goals, organize projects, and meet deadlines.
 * [Trello](https://trello.com/) - Visual project management board using cards and lists for organizing freelance tasks, clients, and workflows.
 * [Freelancer](https://www.freelancer.com/) - Another large freelance job marketplace with bidding system and milestone-based project management.
