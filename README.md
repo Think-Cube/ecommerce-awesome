@@ -93,6 +93,7 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 * [Magistry](https://www.magistry.io/) - Agents that run a store's marketing and ads, product feeds, catalog, customer service and reviews from one live data layer, for Shopify, WooCommerce, Shopware, Magento, PrestaShop and Lightspeed. Changes are proposed for approval or applied within limits, logged and undoable. Free plan available.
 
 ---
+* [ThreadFox](https://threadfox.vip) - Reddit outreach for stores: an AI agent (Claude or Codex) reads each subreddit's rules, drafts posts and replies you approve, posts from your own browser and rechecks each post; or a done-for-you 30-day campaign.
 
 ### 🤖 AI Commerce & Agentic Commerce
 
