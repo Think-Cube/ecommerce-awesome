@@ -75,6 +75,7 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 * [Shoutlet (Spredfast)](http://www.spredfast.com/) - Social advertising and content management platform integrated with enterprise social media solutions.
 * [Ad Spend Scaling Simulator](https://calcrux.com/tools/ecommerce/ad-spend-scaling-simulator) - Free simulator to model how ad spend increases affect ROAS, revenue, and profit at scale before committing budget.
 * [Amazon ROAS Calculator](https://calcrux.com/tools/ecommerce/amazon-ads-roas-calculator) - Free tool to calculate Return on Ad Spend, break-even ROAS, and target ACoS for Amazon PPC campaigns.
+* [UGC Rates Calculator](https://ugcratescalculator.com/) - Free, no-signup calculator for e-commerce brands and creators to price UGC ad creatives, extra hooks, paid usage rights, whitelisting, and raw footage.
 
 ---
 
