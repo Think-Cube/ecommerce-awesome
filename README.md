@@ -100,6 +100,8 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 * [Packrift Tools Hub](https://packrift.com/pages/tools) - Free packaging calculators and AI-commerce resources for carton fit, dimensional weight, and packaging procurement workflows.
 * [Ecommerce ChatGPT Prompts](https://www.xpay.sh/prompts/) - Free, copy-and-run ChatGPT prompt library for online stores: 924 prompts across 43 product categories and 10 marketing tasks.
 
+* [IMBA Wallet Agent API & MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed prepaid spend-only MCP servers, OpenAPI 3.0.3 (`https://imbawallet.com/openapi/agent.json`), and Ed25519 API for AI agents to issue virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ digital gift cards with zero crypto-withdrawal endpoints.
+
 ---
 
 ### 👥 Referrals
