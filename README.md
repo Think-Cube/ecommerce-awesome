@@ -172,6 +172,7 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 * [Alexa Traffic Rank](https://www.alexa.com/) - (Service retired in 2022) Previously provided web traffic data and competitive analysis including site ranking and audience insights.
 * [MozBar](https://moz.com/tools/seo-toolbar) - Free browser extension offering instant SEO metrics like domain authority, link data, and on-page analysis.
 * [SimilarWeb](https://www.similarweb.com/) - Web analytics tool that provides traffic estimates, referral sources, and audience behavior across any website.
+* [SoldFetch eBay Sold Price Checker](https://soldfetch.com/tools/ebay-sold-price-checker) – compares recent eBay sold prices, with five free searches per day and no account required.
 * [TalkWalker](https://www.talkwalker.com/) - Social listening and analytics platform for tracking brand mentions, sentiment, and campaign performance.
 * [Google Alerts](https://www.google.com/alerts) - Free tool for monitoring the web for new content on specific keywords, brands, or competitors.
 * [Keyhole](https://keyhole.co/) - Real-time social media analytics tool that tracks hashtags, keywords, accounts, and campaign performance.
