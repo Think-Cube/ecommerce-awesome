@@ -19,6 +19,7 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 * [Dlvr.it](https://dlvr.it/) – automated content distribution to social channels.
 * [Mention](https://mention.com/) – real-time brand mention monitoring across web and networks.
 * [Cyfe](http://www.cyfe.com/) – all-in-one business dashboard including social stats.
+* [TKMetrics](https://tkmetrics.com/) – TikTok creator stats, hashtag trends and earnings estimates from public TikTok data.
 
 ---
 
