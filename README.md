@@ -13,6 +13,7 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 * [Tweetdeck](https://tweetdeck.com/) – real-time Twitter management dashboard.
 * [Buffer](https://buffer.com/) – post planning with performance analytics.
 * [Bit.ly](https://bit.ly/) – URL shortening and click tracking.
+* [SeedTopic](https://seedtopic.com/en/home) – self-serve Reddit marketing and REST API with free brand diagnosis, rule pre-checks, and visibility verification.
 * [SproutSocial](http://sproutsocial.com/) – social media publishing and engagement analytics.
 * [Agorapulse](http://www.agorapulse.com/) – social inbox and reporting for teams.
 * [Sprinklr](http://www.sprinklr.com/) – enterprise customer experience & social marketing.
