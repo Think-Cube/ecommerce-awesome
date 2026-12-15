@@ -26,7 +26,18 @@ Use GitHub Issues to:
 - Use the existing entry style: `* [Name](url) – description.`
 - Add new entries in alphabetical order within their section
 - The tool must be actively maintained (last release or commit within the past 2 years)
-- Do not add self-promotional links or paid-only tools without a meaningful free tier
+- Paid-only tools without a meaningful free tier are not accepted
+
+### Submitting your own tool
+
+You may propose a tool you build or work for only if all of the following hold:
+
+- it has a meaningful free plan or is open source;
+- it has been publicly available and actively developed for at least 2 years;
+- the entry meets every guideline above;
+- you say in the pull request that you are affiliated with the tool.
+
+One entry per tool; do not submit the same tool again after it has been declined unless the reason has been addressed.
 
 ## Code of Conduct
 
