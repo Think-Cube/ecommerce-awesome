@@ -350,6 +350,7 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 
 * [Fits.me](https://www.fits.me/) - Virtual fitting room solution that helps customers find the right size and fit for apparel, reducing returns and increasing satisfaction.
 * [Idomoo](https://idomoo.com/) - Personalized video platform that creates dynamic, customized videos to boost product engagement and conversion.
+* [Magic Hour](https://magichour.ai/products/image-to-video) – browser-based AI image-to-video and visual editing platform for turning product photos into short videos.
 * [Webyclip](https://www.webyclip.com/) - Interactive video platform that allows brands to create shoppable videos and rich media experiences to enhance product visibility.
 * [VideoGen](https://videogen.io/video-editor-for-ecommerce) - AI video editor for turning product images and scene-by-scene storyboards into product videos and ads.
 * [Sirv](https://www.sirv.com/) - Image hosting and optimization service that provides 360-degree spins, zoom, and fast-loading images to improve product presentation.
