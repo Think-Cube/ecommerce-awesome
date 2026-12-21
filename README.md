@@ -113,6 +113,7 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 ### 🎨 Design
 
 * [Canva](https://www.canva.com/) - Drag‑and‑drop graphic design tool ideal for creating social posts, ads, presentations, and more.
+* [Nexior](https://github.com/AceDataCloud/Nexior) – self-host a product-image workspace for reference-based drafts and edits using metered APIs.
 * [Pexels](https://www.pexels.com/) - Free stock photography and video library for use in content and design projects.
 * [Sketch App Resources](http://www.sketchappsources.com/) - Curated site with UI kits, icons, and design assets for Sketch users. 
 * [Sketch](https://www.sketchapp.com/) - Vector-based design app focused on UI, UX, and mobile app interfaces (macOS only).
