@@ -233,6 +233,7 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 * [Hitsteps](https://www.hitsteps.com/) – real-time website analytics with click heatmaps, funnels and session recording for online stores.
 * [PixelTrackerTools GTM Purchase Tag Audit](https://pixel-tracker.pixeltrackertools.workers.dev/tools/gtm-purchase-tag-audit) – flags possible duplicate Shopify purchase tags in a GTM export locally in the browser, with no sign-in.
 * [Segment](https://segment.com/) - Customer data platform that collects, cleans, and routes data to analytics and marketing tools for unified tracking and personalization.
+* [FlipMarginCalc](https://flipmargincalc.com/) – free seller fee and profit calculator comparing major marketplaces with reverse pricing.
 * [FullStory](https://www.fullstory.com/) - Digital experience analytics platform that records and visualizes user sessions, highlighting friction points and opportunities to improve UX.
 * [Google URL Builder](https://ga-dev-tools.appspot.com/campaign-url-builder/) - Tool to generate UTM-tagged URLs for precise campaign tracking in Google Analytics.
 * [Etsy Search Scraper](https://apify.com/publicrecords/etsy-search-scraper) - Etsy search results by keyword: price, rating, reviews, Bestseller badge, ad flag, rank (Apify Actor, API + MCP).
