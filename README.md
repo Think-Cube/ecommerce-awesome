@@ -149,7 +149,7 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 * [Shopify](https://www.shopify.com/) - Hosted e-commerce platform with drag-and-drop store builder, built-in payments, and a large app ecosystem. Ideal for fast setup and scalability.
 * [BigCommerce](https://www.bigcommerce.com/) - Cloud-based platform for growing brands and enterprises, with strong SEO features, multi-channel integration, and advanced customization.
 * [WooCommerce](https://woocommerce.com/) - Open-source plugin for WordPress that turns any site into a full-featured online store. Highly customizable with thousands of extensions.
-* [Magento](https://business.adobe.com/products/magento/magento-commerce.html) - Enterprise-grade e-commerce platform (now Adobe Commerce) with powerful features for large, complex stores. Requires more development effort.
+* [Magento](https://github.com/magento/magento2) - Enterprise-grade e-commerce platform (now Adobe Commerce) with powerful features for large, complex stores. Requires more development effort.
 * [Squarespace](https://www.squarespace.com/) - Website builder with built-in e-commerce, perfect for creators and small businesses who value aesthetics and simplicity.
 * [Wix](https://www.wix.com/) - User-friendly website builder offering e-commerce functionality with templates, drag-and-drop design, and app integrations.
 * [Gumroad](https://gumroad.com/) - Lightweight platform for creators to sell digital products, subscriptions, and memberships directly to fans.
@@ -189,7 +189,7 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 
 ### 📘 Facebook
 
-* [SocialAppsHQ](http://www.socialappshq.com/) - Platform offering Facebook marketing tools like custom apps, contests, and page management to increase engagement and conversions.
+* [SocialAppsHQ](https://www.socialappshq.com/) - Platform offering Facebook marketing tools like custom apps, contests, and page management to increase engagement and conversions.
 * [Crowdfire](https://crowdfireapp.com/) - Social media management tool supporting Facebook, helping with content scheduling, audience insights, and automated publishing.
 * [Buffer](https://buffer.com/) - Social media scheduler and analytics platform that enables managing posts, engagement, and performance on Facebook and other channels.
 * [Meta Business Suite](https://business.facebook.com/) - Official Meta platform for managing Facebook and Instagram pages, ads, content scheduling, and messaging in one unified dashboard.
