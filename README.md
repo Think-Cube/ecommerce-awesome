@@ -10,7 +10,6 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 ### 🧵 Social Media
 
 * [Hootsuite](https://hootsuite.com/) – manage and schedule posts across multiple social platforms.
-* [Tweetdeck](https://tweetdeck.com/) – real-time Twitter management dashboard.
 * [Buffer](https://buffer.com/) – post planning with performance analytics.
 * [Bit.ly](https://bit.ly/) – URL shortening and click tracking.
 * [SproutSocial](http://sproutsocial.com/) – social media publishing and engagement analytics.
@@ -35,7 +34,6 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 * [Campaign Monitor](https://www.campaignmonitor.com/) – drag-and-drop email creation.
 * [Bronto](https://bronto.com/) – email marketing for larger retailers.
 * [Mailjet](https://www.mailjet.com/) – collaborative email editor with API.
-* [Betaout](https://www.betaout.com/) – e-commerce focused email automation.
 * [Hiver](https://hiverhq.com/) – email sharing and collaboration in Gmail.
 * [Good Email Copy](https://www.goodemailcopy.com/) – inspiration for high-converting emails.
 
@@ -57,11 +55,9 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 
 * [Zopim](https://www.zopim.com/) - Real-time chat widget that integrates with Zendesk for live engagement and visitor tracking.
 * [LiveChat](https://www.livechat.com/) - Customizable live chat solution with proactive chat invitations, analytics, and multi-platform support.
-* [BoldChat](https://www.boldchat.com/) - Live chat platform with advanced routing, analytics, and integration with CRM systems.
 * [Olark](https://www.olark.com/) - Lightweight live chat widget offering real-time support, visitor insights, and simple customization.
 * [LivePerson](https://www.liveperson.com/) - AI-powered messaging platform for engaging customers at scale through chatbots and live agents.
 * [Live2Support](https://www.live2support.com/) - Feature-rich live chat with multi-language support, co-browsing, and offline messaging.
-* [Tagove](https://www.tagove.com/) - Live chat and video chat solution with features like screen sharing and annotations.
 * [SnapEngage](https://snapengage.com/) - Live chat tool offering HIPAA compliance, Salesforce integration, and proactive chat routing.
 
 ---
@@ -142,7 +138,7 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 
 ### ⚡ AEO (Answer Engine Optimization)
 
-* [Google Structured Data](https://developers.google.com/search/docs/appearance/structured-data/intro) - Google’s guidelines and testing tools for schema markup to enhance rich results.
+* [Google Structured Data](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data) - Google’s guidelines and testing tools for schema markup to enhance rich results.
 * [Bing Chat Submission](https://www.bing.com/webmasters/) - Interface for submitting websites and sitemaps directly to Bing’s indexing engine.
 * [AEO.dev](https://www.aeo.dev/) – Analytics and tooling platform focused on optimizing content for AI voice assistants and chatbots.
 
@@ -153,17 +149,15 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 * [Shopify](https://www.shopify.com/) - Hosted e-commerce platform with drag-and-drop store builder, built-in payments, and a large app ecosystem. Ideal for fast setup and scalability.
 * [BigCommerce](https://www.bigcommerce.com/) - Cloud-based platform for growing brands and enterprises, with strong SEO features, multi-channel integration, and advanced customization.
 * [WooCommerce](https://woocommerce.com/) - Open-source plugin for WordPress that turns any site into a full-featured online store. Highly customizable with thousands of extensions.
-* [Magento](https://www.magento.com/) - Enterprise-grade e-commerce platform (now Adobe Commerce) with powerful features for large, complex stores. Requires more development effort.
+* [Magento](https://business.adobe.com/products/magento/magento-commerce.html) - Enterprise-grade e-commerce platform (now Adobe Commerce) with powerful features for large, complex stores. Requires more development effort.
 * [Squarespace](https://www.squarespace.com/) - Website builder with built-in e-commerce, perfect for creators and small businesses who value aesthetics and simplicity.
 * [Wix](https://www.wix.com/) - User-friendly website builder offering e-commerce functionality with templates, drag-and-drop design, and app integrations.
 * [Gumroad](https://gumroad.com/) - Lightweight platform for creators to sell digital products, subscriptions, and memberships directly to fans.
 * [Storenvy](https://www.storenvy.com/) - E-commerce marketplace and customizable storefronts for indie brands, makers, and artists.
 * [SendOwl](https://www.sendowl.com/) - Tool to sell digital goods and services with secure delivery, subscriptions, and affiliate marketing tools.
 * [Cratejoy](https://www.cratejoy.com/) - Platform built for subscription box businesses, offering storefronts, order management, and analytics.
-* [Celery](https://www.trycelery.com/) - Pre-order and crowdfunding platform for creators and startups to launch and manage early-stage product sales.
 * [3dcart](https://www.3dcart.com/) - All-in-one e-commerce solution with built-in marketing, SEO tools, and support for complex catalogs (now Shift4Shop).
 * [Snipcart](https://snipcart.com/) - Developer-friendly shopping cart you can add to any website using HTML and JavaScript, great for JAMstack and static sites.
-* [Naratake](https://naratake.com/en) - Website builder for local businesses with drag-and-drop editing and 40 industry starting points, offering online ordering and bookings at 0% commission through your own Stripe.
 
 ---
 
@@ -186,7 +180,6 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 
 * [Ritetag](https://ritetag.com/) - Tool that suggests trending and high-performing hashtags in real time to improve tweet visibility.
 * [Tagboard](https://tagboard.com/) - Aggregates and displays content from social media platforms, including X, based on hashtags or keywords.
-* [Trendsmap](https://www.trendsmap.com/) - Real-time map visualization of trending topics and hashtags on X by location.
 * [Crowdfire](https://crowdfireapp.com/) - Social media management tool for scheduling posts, tracking engagement, and growing followers on X and other platforms.
 * [Buffer](https://buffer.com/) - Popular social media scheduling and analytics tool that supports X along with Facebook, Instagram, and LinkedIn.
 * [Xquik](https://xquik.com/) - X automation API for tweet search, user lookup, monitoring, and campaign research workflows.
@@ -211,7 +204,6 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 
 * [Liketoknow.it](https://liketoknow.it/) - Influencer-driven platform that allows users to shop directly from Instagram content using affiliate links and styled looks.
 * [IconoSquare](https://pro.iconosquare.com/) - Advanced analytics and management tool for Instagram and Pinterest, including follower tracking, engagement metrics, and content planning.
-* [Link Big](http://www.link-big.com/) - Custom landing page tool to optimize Instagram bio links and drive traffic to multiple destinations from one link.
 * [Tailwind](https://www.tailwindapp.com/) - Pinterest and Instagram scheduler with smart recommendations for optimal posting times and hashtag performance.
 * [Olapic](https://www.olapic.com/) - User-generated content platform that helps brands collect, curate, and publish customer photos and videos on Instagram and other channels.
 * [Curalate](http://www.curalate.com/) - Visual commerce platform that turns Instagram and Pinterest content into shoppable experiences to drive conversions.
@@ -275,7 +267,6 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 ### 📱 Mobile Experience
 
 * [Shopgate](https://www.shopgate.com/) - Mobile commerce platform that helps retailers build custom mobile apps and optimize mobile shopping experiences.
-* [Zuznow](https://www.zuznow.com/) - Mobile engagement platform focused on personalized marketing, push notifications, and customer retention.
 * [MobiCart](https://www.mobi-cart.com/) - Platform for creating mobile apps for e-commerce stores without coding, supporting multiple payment gateways and integrations.
 * [Localz](https://localz.com/) - Location-based marketing and customer engagement platform to enhance mobile customer experiences in retail environments.
 * [Braze](https://www.braze.com/) - Customer engagement platform for personalized mobile messaging via push notifications, email, and in-app messages.
@@ -294,7 +285,6 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 * [ConversionXL](https://conversionxl.com/blog/) - Blog and training platform specializing in data-driven marketing, CRO, UX, and growth hacking.
 * [Feedly](https://feedly.com/) - RSS aggregator that helps marketers curate, monitor, and discover relevant industry content and blogs in one place.
 * [Scoop.it](https://www.scoop.it/) - Content curation platform enabling users to discover, collect, and share relevant content to engage audiences.
-* [ContentMarketer](https://contentmarketer.io/) - Content marketing automation tool designed to help businesses distribute and promote their content efficiently.
 * [HubSpot Blog](https://blog.hubspot.com/) - Comprehensive inbound marketing and sales blog offering tips, trends, and strategies to grow businesses.
 * [Neil Patel Blog](https://neilpatel.com/blog/) - SEO and digital marketing blog providing actionable advice, tools, and tutorials for improving online presence.
 * [Copyblogger](https://copyblogger.com/blog/) - Blog dedicated to content writing, copywriting, and content marketing strategies to attract and engage audiences.
@@ -313,7 +303,6 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 * [Checkout Boost](https://checkoutboost.com/) - Provides upsells, cross-sells, and order bumps directly in the checkout process to maximize average order value.
 * [OneClickUpsell](https://oneclickupsell.com/) - Shopify app for adding post-purchase upsell funnels and boosting checkout conversion rates.
 * [Bolt](https://bolt.com/) - Fast and secure checkout solution that reduces friction and fraud with one-click checkout and instant fraud protection.
-* [Fast Checkout](https://fast.co/) - Frictionless checkout platform with tokenized payments and seamless integrations for faster conversions.
 
 ---
 
@@ -338,7 +327,6 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 * [Yotpo](https://www.yotpo.com/) - Comprehensive user-generated content marketing platform including reviews, ratings, photos, and Q&A to increase conversion rates.
 * [Google My Business](https://www.google.com/business/) - Free tool for managing a business's online presence on Google Search and Maps, including customer reviews and ratings.
 * [eRated](https://www.erated.co/) - Review collection and reputation management platform focused on service industries like HVAC and home services.
-* [TurnTo](https://www.turntonetworks.com/) - Customer review and user-generated content platform offering ratings, reviews, Q&A, and visual content to drive trust and engagement.
 * [Trustpilot](https://www.trustpilot.com/) - Global review platform where customers can share feedback and businesses can showcase verified reviews to improve reputation.
 * [Feefo](https://www.feefo.com/) - Trusted reviews and customer insights platform focused on authentic feedback collection to improve customer experience.
 * [Bazaarvoice](https://www.bazaarvoice.com/) - Enterprise-grade platform for collecting and displaying customer reviews, ratings, and Q&A to boost sales and loyalty.
@@ -348,13 +336,11 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 
 ### 📽️ Product Visibility
 
-* [Fits.me](https://www.fits.me/) - Virtual fitting room solution that helps customers find the right size and fit for apparel, reducing returns and increasing satisfaction.
 * [Idomoo](https://idomoo.com/) - Personalized video platform that creates dynamic, customized videos to boost product engagement and conversion.
 * [Magic Hour](https://magichour.ai/products/image-to-video) – browser-based AI image-to-video and visual editing platform for turning product photos into short videos.
 * [Webyclip](https://www.webyclip.com/) - Interactive video platform that allows brands to create shoppable videos and rich media experiences to enhance product visibility.
 * [VideoGen](https://videogen.io/video-editor-for-ecommerce) - AI video editor for turning product images and scene-by-scene storyboards into product videos and ads.
 * [Sirv](https://www.sirv.com/) - Image hosting and optimization service that provides 360-degree spins, zoom, and fast-loading images to improve product presentation.
-* [3dbin](https://www.3dbin.com/) - 3D product visualization platform enabling interactive, high-quality 3D product models to increase customer engagement.
 * [Google Products Structured Data](https://developers.google.com/search/docs/data-types/products) - Schema markup guidelines from Google that enable enhanced search result listings with rich product information to improve visibility.
 * [Threekit](https://www.threekit.com/) - 3D and augmented reality platform allowing brands to create customizable, interactive product visuals and configurators.
 * [Cylindo](https://www.cylindo.com/) - 3D product visualization and AR platform designed to help furniture and home goods brands showcase products online.
