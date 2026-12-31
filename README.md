@@ -44,6 +44,7 @@ List of popular marketing tools and add-ons which are used by e-commerce stores.
 ### 🧑‍💻 Customer Support
 
 * [Zendesk](https://zendesk.com/) - A cloud-based help desk solution offering ticketing, self-service, and customer support features, ideal for scalable support teams.
+* [FeedLog](https://feedlog.ai/) - An open-source AI customer support platform that answers questions in an in-app widget, hands unresolved conversations to a shared inbox, and captures product feedback from support chats.
 * [Desk](https://desk.com/) - User-friendly customer support platform focusing on ticketing and workflow automation for small to medium businesses.
 * [Helpscout](https://helpscout.net/) - Email-based help desk software that feels like a shared inbox, with collaboration tools and knowledge base integration.
 * [Intercom](https://intercom.io/) - A customer messaging platform combining live chat, bots, email campaigns, and help desk tools in one.
